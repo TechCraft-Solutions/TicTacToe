@@ -1,0 +1,13 @@
+[package]
+name = "tictactoe"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+# Dioxus over the system webview replaces the removed native GPUI shell.
+default = ["dioxus-shell"]
+dioxus-shell = ["forge/dioxus-shell"]
+web-server = ["forge/web-server"]
+
+[dependencies]
+forge = { path = "../forge" }
