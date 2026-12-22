@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=TicTacToe
+Comment=Classic tic tac toe with a bot, shop and rewards
+Exec=tictactoe
+Icon=tictactoe
+Terminal=false
+Categories=Game;BoardGame;
